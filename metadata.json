@@ -1,0 +1,6 @@
+{
+  "name": "AI Warehouse Robot: Task Planning & Pathfinding",
+  "description": "Interactive 2D warehouse robot simulation implementing AO* task planning, BFS, UCS, A*, and Greedy Best-First Search with dynamic obstacles, battery management, and user-configurable start and end points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
